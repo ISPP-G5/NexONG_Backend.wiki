@@ -19,6 +19,7 @@ The _type_ keyword can be:
 * docs: when only documentation is modified.
 
 ## Branches
+Any type of branch must always be linked with an existing issue.
 ### Feature branch
 Any new feature-inducing branches must always be created from _develop_. The naming convention will be the following:
 ```
