@@ -32,3 +32,15 @@ The other type of branch would be a _hotfix_ branch, created when a bug needs to
 ```
 hotfix/<bug-issue-number>-<bug-name>
 ```
+
+## Code formatting
+To make our code more homogeneous, the VSCode extension Black Formatter comes in handy.
+
+1. Go to VSCode -> Extensions -> Search "Black Formatter"
+
+![image](https://github.com/ISPP-G5/NexONG_Backend/assets/73229219/9e290098-f218-46c8-8713-99f5615f88cf)
+
+2. Go to Settings -> Search "Format"
+3. Enable the following options:
+
+![image](https://github.com/ISPP-G5/NexONG_Backend/assets/73229219/36fbe208-2418-4c45-bcb2-70387817d50b)
